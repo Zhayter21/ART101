@@ -5,3 +5,13 @@ html {
 }
 button{ cursor: url(nanaslug.png), auto;
 }
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    user-select: none;
+}
+body {
+    background: #BFF2E5;
+    padding: 50px;
+}
