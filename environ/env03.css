@@ -40,7 +40,7 @@ p {
   flex: 1;
   padding: 20px;
   background-color: rgba(114, 145, 114, 0.75);
-  border: 2px solid #4a634a;
+  border: 2px solid #0e260e;
   border-radius: 15px;
   text-align: center;
   color: #111111;
@@ -50,7 +50,7 @@ p {
   min-height: 60px;
   padding: 15px;
   margin-bottom: 15px;
-  background-color: rgba(145, 178, 145, 0.65);
+  background-color: rgba(40, 52, 40, 0.65);
   border: 1px solid #4a634a;
   border-radius: 10px;
   display: flex;
