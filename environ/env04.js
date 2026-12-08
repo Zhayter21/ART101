@@ -1,7 +1,6 @@
 $(document).ready(function() {
   let envTitle = "Toxic Wasteland — Year 2160";
   let envElements = ["Rubble", "Abandoned City Ruins", "Parachute Medkit", "Scraps", "Trash Can Lid"];
-  let mainEntity = "Thyme (Survivor)";
   let scanCount = 0;
 
   $("#btn-event").click(function() {

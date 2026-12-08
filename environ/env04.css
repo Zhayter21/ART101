@@ -11,7 +11,6 @@ p {
   border-radius: 12px;
 }
 
-/* Lines up Thyme, the panel, and the medkit side-by-side */
 .middle-row {
   display: flex;
   align-items: center;
